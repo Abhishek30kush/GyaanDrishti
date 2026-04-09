@@ -1,0 +1,203 @@
+.study-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.study-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.study-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: var(--space-sm);
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.study-subtitle {
+  font-size: 1.25rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-2xl);
+  line-height: 1.6;
+}
+
+.study-content {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.study-content h2 {
+  font-size: 1.75rem;
+  margin: var(--space-2xl) 0 var(--space-md);
+  color: var(--accent-primary);
+}
+
+.study-content h3 {
+  font-size: 1.4rem;
+  margin: var(--space-xl) 0 var(--space-sm);
+  color: var(--teal);
+}
+
+.study-content p {
+  margin-bottom: var(--space-lg);
+}
+
+.study-content ul, .study-content ol {
+  margin-bottom: var(--space-lg);
+  padding-left: var(--space-xl);
+}
+
+.study-content li {
+  margin-bottom: var(--space-sm);
+}
+
+.key-takeaways {
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin: var(--space-3xl) 0;
+  border-left: 4px solid var(--accent-primary);
+}
+
+.key-takeaways h4 {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-md);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.study-actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-xl);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Quiz Styles */
+.quiz-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-3xl) var(--space-lg);
+}
+
+.quiz-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: var(--space-3xl);
+  position: relative;
+}
+
+.quiz-progress {
+  height: 6px;
+  background: rgba(255,255,255,0.05);
+  border-radius: var(--radius-full);
+  margin-bottom: var(--space-2xl);
+  overflow: hidden;
+}
+
+.quiz-progress-fill {
+  height: 100%;
+  background: var(--accent-gradient);
+  transition: width 0.4s ease;
+}
+
+.question-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: var(--space-2xl);
+  line-height: 1.4;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+.option-btn {
+  text-align: left;
+  padding: var(--space-lg);
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  color: var(--text-primary);
+  font-size: 1rem;
+  transition: all var(--transition-base);
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.option-btn:hover:not(:disabled) {
+  border-color: var(--accent-primary);
+  background: var(--bg-glass-hover);
+  transform: translateX(8px);
+}
+
+.option-btn.selected {
+  border-color: var(--accent-primary);
+  background: rgba(249, 115, 22, 0.1);
+}
+
+.option-btn.correct {
+  border-color: var(--green);
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.option-btn.wrong {
+  border-color: var(--red);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.quiz-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--space-2xl);
+}
+
+.score-display {
+  text-align: center;
+  animation: scaleIn 0.5s ease;
+}
+
+.score-number {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: var(--space-sm);
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .study-title { font-size: 1.8rem; }
+  .study-subtitle { font-size: 1.1rem; }
+  .study-content { font-size: 1rem; }
+  .quiz-card { padding: var(--space-xl); }
+  .question-text { font-size: 1.2rem; }
+  .study-content table { 
+    display: block; 
+    overflow-x: auto; 
+    white-space: nowrap; 
+    width: 100%;
+    margin-bottom: var(--space-md);
+  }
+}
